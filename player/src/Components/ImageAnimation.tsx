@@ -50,8 +50,8 @@ export const ImageAnimation: FC<Props> = ({
     <Img
       style={{
         ...imageStyles,
-        objectPosition: hotspot,
-        transformOrigin: hotspot,
+        objectPosition: "center",
+        transformOrigin: "center",
         transform,
       }}
       src={asset.url}

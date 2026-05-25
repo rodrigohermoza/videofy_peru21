@@ -16,7 +16,7 @@
   },
   "people": {
     "default": {
-      "voice": "h9K1sOblwDPp0OVDDPUJ",
+      "voice": "21m00Tcm4TlvDq8ikWAM",
       "model_id": "eleven_turbo_v2_5",
       "stability": 0.5,
       "similarity_boost": 0.8,
@@ -66,8 +66,8 @@
     "backgroundMusicVolume": 1,
     "backgroundMusic": "https://static.vg.no/videofy/background-music/dark-mektig.mp3",
     "intro": {
-      "portrait": "/api/brand-assets/intro_outro_wipes/intro.webm",
-      "landscape": "/api/brand-assets/intro_outro_wipes/intro.webm",
+      "portrait": "/api/brand-assets/intro_outro_wipes/intro_nuevo.webm",
+      "landscape": "/api/brand-assets/intro_outro_wipes/intro_nuevo.webm",
       "duration": 3,
       "offset": -0.88
     },
@@ -78,8 +78,8 @@
       "offset": -0.76
     },
     "outro": {
-      "portrait": "/api/brand-assets/intro_outro_wipes/outro.webm",
-      "landscape": "/api/brand-assets/intro_outro_wipes/outro.webm",
+      "portrait": "/api/brand-assets/intro_outro_wipes/outro_nuevo.webm",
+      "landscape": "/api/brand-assets/intro_outro_wipes/outro_nuevo.webm",
       "duration": 3,
       "offset": -0.76
     }

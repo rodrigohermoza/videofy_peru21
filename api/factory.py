@@ -27,7 +27,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     resolver = ConfigResolver(settings.config_root_abs)
     llm = LLMService(api_key=settings.openai_api_key, model=settings.openai_model)
     tts = ElevenLabsService(
-        api_key=settings.elevenlabs_api_key,
+        api_key=settings.openai_api_key,
         voice_id="",
         ffprobe_bin=settings.ffprobe_bin,
         ffmpeg_bin=settings.ffmpeg_bin,
